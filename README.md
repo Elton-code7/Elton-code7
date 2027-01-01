@@ -1,4 +1,3 @@
-# Elton-code7
 
 <a href="https://elton-code7.github.io/Portifolio2.0/">
   <picture>
@@ -106,7 +105,3 @@ Estou em fase de aprendizado ativo, buscando construir uma base sólida em redes
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Elton-code7/Elton-code7/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/Elton-code7/Elton-code7/output/snake.svg" width="100%" alt="Cobrinha percorrendo o gráfico de contribuições" />
 </picture>
-
-<p align="center">
-  <a href="https://elton-code7.github.io/Portifolio2.0/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/signature.svg" /><img src="./assets/light/signature.svg" width="110" alt="Assinatura de Elton Silva" /></picture></a>
-</p>
