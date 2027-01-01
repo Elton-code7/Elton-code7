@@ -21,9 +21,19 @@ jobs:
             dist/snake.svg?color_snake=#8a5fc7&color_dots=#ede6e1,#dccbf0,#bd9ce4,#9a74cf,#c2508a
             dist/snake-dark.svg?color_snake=#ffcd8c&color_dots=#1a1411,#4a2a16,#8a4a22,#eb823c,#ffcd8c
 
-      - uses: crazy-max/ghaction-github-pages@v5
-        with:
-          target_branch: output
-          build_dir: dist
+      - name: Publicar no branch output
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd dist
+          if [ "${#GITHUB_SHA}" -eq 64 ]; then
+            git init -q -b output --object-format=sha256
+          else
+            git init -q -b output --object-format=sha1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Atualiza cobrinha de contribuições"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
